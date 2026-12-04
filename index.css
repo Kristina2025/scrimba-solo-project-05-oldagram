@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #ededed;
+  font-family: "Source Code Pro", monospace;
+  font-size: 0.813rem;
+  font-weight: normal;
+}
+
+header {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #c6c6c6;
+}
+
+main {
+  width: 100%;
+  max-width: 23.5rem;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 8.25rem;
+  height: auto;
+}
+
+.user-img,
+.poster-img {
+  width: 2.125rem;
+  height: auto;
+  border-radius: 50%;
+}
+
+.post {
+  margin-bottom: 1.5rem;
+}
+
+.post-header {
+  background-color: #fff;
+  padding: 0.625rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.post-body {
+  background-color: #fff;
+}
+
+.poster-name {
+  font-weight: 700;
+}
+
+.post-img {
+  width: 23.438rem;
+  height: 23.438rem;
+  display: block;
+}
+
+.icon-btn {
+  border: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.icon {
+  width: 1.5rem;
+  transition: 0.2s ease;
+}
+
+.icon:hover,
+.icon:focus {
+  opacity: 0.5;
+}
+
+.post-footer {
+  background-color: #fff;
+  padding: 1.25rem 1rem 1rem 0.625rem;
+}
+
+.post-likes {
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+
+.poster-username {
+  font-weight: 700;
+}
+
+.post-text {
+  margin-top: 0.75rem;
+}
